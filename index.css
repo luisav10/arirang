@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+header{
+    height: 100vh;
+    max-width: 100vw;
+    background-image: url(https://static.wikia.nocookie.net/the-bangtan-boys/images/5/57/BTS_ARIRANG_Concept_Picture_3.png/revision/latest?cb=20260320042721);
+    background-size: cover;
+    margin-bottom: 0;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.322);
+}
+.navbar{
+    padding: 26px 38px;
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(0, 0, 0, 0.164);
+    position: fixed;
+    width: 100vw;
+    z-index: 1;
+}
+.navbar img{
+    width: 100px;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 17px;
+    transition: ease-in-out linear 2s;
+}
+.btn-navbar{
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-right: 20px;
+}
+.inicio h1{
+    color: rgba(255, 255, 255, 0.226);
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.322);;
+    display: flex;
+    padding-top: 300px;
+    justify-content: center;
+    align-items: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 70px;
+    transition: 2s ease-in;
+}
+.inicio h1:hover{
+    color: white;
+    transition: 1s ease-in;
+}
+
+
+.sobre{
+    margin-top: 0;
+}
+.sobre .infos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    gap: 80px;
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
+.infos img{
+    width: 450px;
+}
+.infos p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 18px;
+}
+.infos h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    font-size: 50px;
+}
+.infos-texto{
+    display: flex;
+    flex-direction: column;
+}
+.infos-texto span{
+    color: gray;
+    font-size: 20px;
+}
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden; /* Esconde as imagens fora da tela */
+}
+
+.carousel-track {
+  display: flex; /* Organiza imagens lado a lado */
+  width: calc(300px * 14); /* 200px (largura da imagem) * 9 (total de slides + duplicados) */
+  animation: scroll 15s linear infinite; /* Tempo da animação */
+}
+
+.carousel-item {
+  width: 300px; /* Largura de cada imagem */
+   /* Espaçamento entre imagens */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta a imagem sem distorcer */
+}
+
+/* Animação */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-100px * 14)); } /* Move o total das 7 imagens */
+}
+
+
+.membros{
+    padding: 50px 10px;
+    background-image: url(https://shop.bts-official.uk/cdn/shop/files/ECHO_StoreTheme_PART2share-image.png?v=1768529188);
+    background-size: 85px;
+    background-position: center;
+}
+
+.grupo{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+}
+.card-membro{
+    width: 34vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 35px 30px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.322);
+    margin: 10px;
+    background-color: white;
+}
+.card-membros{
+    width: 34vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 35px 30px;
+    margin: 10px;
+}
+.card-membro h2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: red;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+.card-membro p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: 350px;
+}
+.card-membro img{
+    width: 350px;
+    margin-bottom: 10px;
+}
+
+.musicas{
+    background-color: rgb(26, 26, 26);
+}
+.musicas img{
+    width: 500px;
+}
+.album{
+    display: flex;
+    flex-direction: row;
+    padding: 25px;
+    align-items: center;
+}
+.album p{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 26px;
+    padding: 30px;
+    color: white;
+}
